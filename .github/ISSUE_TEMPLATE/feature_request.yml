@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a topic, catalog fix, or workflow improvement.
+title: 'feat: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is hard or missing today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Interactive Atlas map
+        - Catalog records and taxonomy
+        - Training HQ
+        - Study Calendar
+        - Linear Path + Auto Planner
+        - UI and accessibility
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This keeps Web Security Atlas local-first and dependency-free.
+          required: true
+        - label: I searched existing issues and this is not a duplicate.
+          required: true

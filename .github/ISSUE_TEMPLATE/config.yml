@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/VarshSec/web-security-atlas/security/advisories/new
+    about: Report a security problem privately. Do not open a public issue.
+  - name: Usage question or idea
+    url: https://github.com/VarshSec/web-security-atlas/issues/new?template=feature_request.yml
+    about: Ask about workflow ideas, catalog improvements, or roadmap features.

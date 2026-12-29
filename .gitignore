@@ -1,0 +1,15 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / local artifacts
+node_modules/
+*.log
+tmp/
+.env
+.env.*
