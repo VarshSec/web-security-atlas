@@ -1,15 +1,17 @@
 <div align="center">
 
-<a href="https://varshsec.github.io/web-security-atlas/"><img src="public/banner.svg" alt="Web Security Atlas 3.01 — Map web security. Learn in order." width="100%" /></a>
+<a href="https://varshsec.github.io/web-security-atlas/"><img src="public/banner.svg" alt="Web Security Atlas 3.01 — All web security labs. One combined platform." width="100%" /></a>
 
-### Map web security. Learn in order. Practise with purpose.
+### All web security labs. One combined platform.
 
-A zero-dependency, offline-first interactive vulnerability atlas and study OS — built
-as a single HTML file with 52 topics, 7 tiers, 1,426 catalog records across 19 legal
-practice platforms, Training HQ, a weekly Study Calendar, and a Linear Path + Auto
-Planner.
+An open-source, zero-dependency hub that unifies **1,426 catalog records** and
+**86 curated practice entries** across **PortSwigger Academy, OWASP Juice Shop,
+WebGoat, DVWA, bWAPP, OverTheWire Natas, SQLi Labs, TryHackMe, Hack The Box Academy,
+PentesterLab, Hacker101, Root-Me, picoCTF, crAPI**, and more — organized onto a
+**52-topic interactive vulnerability atlas** with **Training HQ**, a **Study
+Calendar**, and a **Linear Path + Auto Planner**.
 
-[**Launch Live App ↗**](https://varshsec.github.io/web-security-atlas/) · [Docs](docs/README.md) · [Features](#what-it-does) · [Architecture](#architecture) · [Catalog](#catalog-at-a-glance) · [Contributing](#contributing)
+[**Launch Live App ↗**](https://varshsec.github.io/web-security-atlas/) · [Included Platforms](#all-included-platforms) · [Docs](docs/README.md) · [Features](#what-it-does) · [Architecture](#architecture) · [Contributing](#contributing)
 
 [![Validation](https://img.shields.io/badge/validation-passing-3ee58f)](scripts/validate.mjs)
 [![Pages](https://img.shields.io/badge/GitHub%20Pages-live-3ee58f?logo=github&logoColor=white)](https://varshsec.github.io/web-security-atlas/)
@@ -23,6 +25,7 @@ Planner.
 ![HTML5](https://img.shields.io/badge/HTML5-single%20file-e34f26?logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-zero%20dependencies-f7df1e?logo=javascript&logoColor=black)
 ![Offline](https://img.shields.io/badge/offline--first-localStorage-3ee58f)
+![Platforms](https://img.shields.io/badge/platforms-19%20indexed%20%2B%206%20tracks-e5ad4b)
 ![Topics](https://img.shields.io/badge/topics-52%20across%207%20tiers-77b8ff)
 ![Catalog](https://img.shields.io/badge/catalog-1%2C426%20records-c6a2ff)
 
@@ -35,32 +38,92 @@ Planner.
 | Start here | Learn the system | Work on it |
 | --- | --- | --- |
 | [Live app](https://varshsec.github.io/web-security-atlas/) | [Architecture](docs/ARCHITECTURE.md) | [Contributing](#contributing) |
-| [Quick start](#quick-start) | [Catalog breakdown](docs/CATALOG.md) | [Changelog](CHANGELOG.md) |
-| [What it does](#what-it-does) | [Security model](docs/security.md) | [FAQ](#faq) |
+| [All included platforms](#all-included-platforms) | [Catalog breakdown](docs/CATALOG.md) | [Changelog](CHANGELOG.md) |
+| [Quick start](#quick-start) | [Security model](docs/security.md) | [FAQ](#faq) |
 | [Screenshots](#screenshots) | [Companion: WvulnLabs](https://github.com/VarshSec/wvulnlabs-roadmap) | [Known limitations](#known-limitations) |
 
 ## Overview
 
-Learning web security usually means bouncing between isolated lab pages, half-read
-OWASP checklists, and scattered browser bookmarks. You see dozens of vulnerability
-names without seeing how they **connect**, which foundations come **first**, or what to
-practise **today**.
+Web security practice is fragmented across two dozen separate sites. PortSwigger has
+Web Security Academy; OWASP maintains Juice Shop, WebGoat, crAPI, and Mutillidae;
+classic labs live in DVWA, bWAPP, SQLi Labs, and XVWA; wargames and CTFs live across
+OverTheWire Natas, TryHackMe, Hack The Box Academy, PentesterLab, Root-Me,
+Hacker101, and picoCTF. Learners spend more time managing browser tabs than building
+skill.
 
-**Web Security Atlas 3.01** turns that sprawl into a single, portable, offline-ready
-workspace inside one `index.html` file:
+**Web Security Atlas 3.01 combines them into one unified workspace** inside a single,
+offline-capable HTML file:
 
 | | |
 | --- | --- |
-| **Interactive map** | 52 vulnerability topics across 7 tiers and 7 domains with 176 directed learning links, pan/zoom, search, filters, Guided Path, and Focus Map mode |
-| **Catalog & Lab Library** | 1,426 merged records (653 unique URLs) across 19 legal practice platforms + an 86-entry quick platform directory |
-| **Training HQ** | 5 guided campaign routes, 6 rotating daily side quests, a recon-to-report mission brief generator, domain skill constellation, field notebook, and duplicate review desk |
-| **Study Calendar** | Local 7-day weekly scheduler with one-click *Build My Week*, custom sessions, and spaced-review markers |
-| **Linear Path + Auto Planner** | Sequential per-topic progression with a 5-stage mastery ladder and adaptive daily lab queues |
+| **One combined lab hub** | **1,426** catalog records (`653` unique URLs) across **19 indexed platforms** plus **6 additional platforms & tracks** in the curated library (`86` entries) — searchable by topic, difficulty tier, platform, and must-solve status |
+| **Interactive vulnerability atlas** | **52** topics across **7** learning tiers and **7** domains with **176** directed learning links, pan/zoom, Guided Path, and Focus Map mode |
+| **Training HQ** | **5** cross-platform campaign routes, **6** rotating daily side quests, a recon-to-report mission generator, domain skill constellation, and field notebook |
+| **Study Calendar** | Local 7-day weekly scheduler with one-click *Build My Week*, custom sessions, and spaced-review checkpoints |
+| **Linear Path + Auto Planner** | Sequential per-topic learning route combining labs across platforms with a 5-stage mastery ladder and adaptive daily queues |
 | **Zero setup** | Pure HTML/CSS/JS — no framework, no bundler, no backend, no accounts, no telemetry |
 
-> **Web Security Atlas is a study map and planner, not an attack tool.** It never scans,
-> proxies, or sends traffic to any target. Every link points to legal training labs,
-> open-source vulnerable apps, or reference documentation.
+> **One unified index, legal targets only:** Web Security Atlas organizes, maps, and
+> sequences links to legal training labs and open-source vulnerable apps into one
+> combined platform. External hosted labs and local Docker targets still execute on
+> their respective platforms; this app never scans, proxies, or sends traffic to any
+> target.
+
+## All included platforms
+
+Instead of picking one vendor or hopping between 20 bookmarks, **Web Security Atlas**
+maps labs from **19 platforms in the unified `sourceLabDB` catalog (1,426 records)**
+plus **6 more platforms & tracks in the curated `labDatabase` directory (86 entries)**
+directly onto every vulnerability node:
+
+### Primary unified catalog (`sourceLabDB` — 1,426 records across 19 platforms)
+
+| Platform | Records | Focus & environment |
+| --- | ---: | --- |
+| [**PortSwigger Web Security Academy**](https://portswigger.net/web-security) | 482 | Interactive hosted web & API security labs (`portswigger-academy` + `zip-portswigger`) |
+| [**OWASP WebGoat**](https://owasp.org/www-project-webgoat/) | 297 | Guided Java lessons for core OWASP web vulnerabilities (local / Docker) |
+| [**OWASP Juice Shop**](https://owasp.org/www-project-juice-shop/) | 245 | Modern deliberately vulnerable JS/Node web & API challenge suite (local / Docker / demo) |
+| [**bWAPP**](http://www.itsecgames.com/) | 128 | Buggy Web Application — 100+ classic PHP web vulnerability exercises (local) |
+| [**OverTheWire Natas**](https://overthewire.org/wargames/natas/) | 73 | Progressive server-side web security wargame levels (`natas0`–`natas34`) |
+| [**SQLi Labs**](https://github.com/Audi-1/sqli-labs) | 69 | Dedicated SQL injection practice environment (error, UNION, blind, second-order) |
+| [**OWASP Mutillidae II**](https://github.com/webpwnized/mutillidae) | 48 | Deliberately vulnerable PHP/MySQL training target mapped to OWASP Top 10 |
+| [**DVWA (Damn Vulnerable Web App)**](https://github.com/digininja/DVWA) | 45 | Multi-difficulty PHP/MySQL vulnerability sandbox (low → impossible) |
+| [**XVWA**](https://github.com/s4n7h0/xvwa) | 19 | Xtreme Vulnerable Web Application in PHP/MySQL |
+| [**Google XSS Game**](https://xss-game.appspot.com/) | 7 | Interactive client-side XSS challenge series |
+| [**TryHackMe**](https://tryhackme.com/) | 2 | Guided hands-on security rooms (free & freemium) |
+| [**Hacker101 CTF**](https://ctf.hacker101.com/) | 2 | Free web-focused CTF targets and flag challenges |
+| [**vAPI**](https://github.com/roottusk/vapi) | 2 | Deliberately vulnerable REST API exercises mapped to OWASP API Top 10 |
+| [**VulnHub**](https://www.vulnhub.com/) | 2 | Downloadable vulnerable VM labs (`Mr-Robot`, `Basic Pentesting 1`) |
+| [**Websec.fr**](https://websec.fr/) | 1 | Code-level web exploitation challenge |
+| [**Root-Me**](https://www.root-me.org/en/Challenges/) | 1 | Community web-client & web-server challenges |
+| [**DVGA (Damn Vulnerable GraphQL App)**](https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application) | 1 | Purpose-built vulnerable GraphQL implementation |
+| [**Google Gruyere**](https://google-gruyere.appspot.com/) | 1 | Classic codelab covering XSS, XSRF, and server flaws |
+| [**OWASP crAPI**](https://github.com/OWASP/crAPI) | 1 | Completely Ridiculous API — modern REST/API & business-logic vulnerabilities |
+
+### Additional platforms & references in the Quick Lab Library (`labDatabase` — 86 entries)
+
+- [**Hack The Box Academy**](https://academy.hackthebox.com/) — free and paid guided security modules
+- [**PentesterLab**](https://pentesterlab.com/exercises) — structured web exploitation exercises (free & pro tracks)
+- [**picoCTF**](https://picoctf.org/) — free web exploitation CTF challenges
+- [**OWASP Security Shepherd**](https://github.com/OWASP/SecurityShepherd) — gamified web & mobile security training platform
+- [**VAmPI**](https://github.com/erev0s/VAmPI) — intentionally vulnerable OpenAPI/REST API lab
+- [**OverTheWire Krypton**](https://overthewire.org/wargames/krypton/) — cryptography prerequisite wargame
+- **Standards & references:** [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/), [OWASP API Security Project](https://owasp.org/www-project-api-security/), [OWASP Top 10](https://owasp.org/www-project-top-ten/), and [MDN HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+
+<details>
+<summary><b>How Web Security Atlas compares to single-platform tracking & scattered bookmarks</b></summary>
+
+<br/>
+
+| | 20 browser tabs & spreadsheets | Single-platform track | **Web Security Atlas 3.01** |
+| --- | --- | --- | --- |
+| Cross-platform coverage | Manual | 1 vendor only | **19 indexed platforms + 6 library tracks** |
+| Vulnerability-first ordering | None | Platform-specific | **52 topics across 7 tiers & 176 links** |
+| Combined search & tier filters | Ctrl+F | Per-site only | **Unified filter by topic, tier, level & platform** |
+| Daily queue & weekly schedule | Manual | None | **Built-in Path + Auto Planner & Study Calendar** |
+| Offline portability | Broken links | Requires account | **Single `index.html` file, zero dependencies** |
+
+</details>
 
 ## Why it exists
 
@@ -218,8 +281,8 @@ your workflow — or use both together:
 | Directed graph edges | **176** (134 unique undirected pairs) |
 | Merged `sourceLabDB` records | **1,426** (`1,365` LAB · `36` POOL · `13` HUNT · `5` CHAIN · `4` WARGAME · `3` ASSESSMENT) |
 | Unique catalog URLs | **653** (`1,230` HTTPS · `196` HTTP · `0` empty) |
-| Distinct lab platforms | **19** (across 24 raw `platformId` keys) |
-| Quick curated `labDatabase` entries | **86** (`56` PortSwigger · `30` free/freemium platforms) |
+| Distinct `sourceLabDB` platforms | **19** (across 24 raw `platformId` keys) |
+| Quick curated `labDatabase` entries | **86** (`56` PortSwigger · `30` platforms/tracks incl. HTB Academy, PentesterLab, picoCTF, Security Shepherd, VAmPI, Krypton) |
 | Topics mapped via `topicLabTaxonomy` | **52 / 52** (`1,328 / 1,426` catalog rows matched) |
 
 Full audited tables live in [docs/CATALOG.md](docs/CATALOG.md).
